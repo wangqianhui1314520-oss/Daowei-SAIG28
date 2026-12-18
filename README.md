@@ -4,7 +4,7 @@ SAIG · 订单 28 · T05 活动与空间布置 · 江岸区蜂鸟创意
 
 一张地图管理自拟点位，师傅拍照提交，负责人查看异常、核准整改，并把进度表交给项目内部人员。**比赛使用本项目的本地版，不要启动旧版。**
 
-> **评委下载（Windows x64 便携包）**：打开 [Releases](https://github.com/wangqianhui1314520-oss/Daowei-SAIG28/releases/latest) 下载 `28-到位-参赛提交.zip`（约 44.6 MB，已含 Node 26 运行库与编译结果，免安装、免联网、免密钥）→ **完整解压** → 打开 `01-到位` → 先双击「赛前自检.cmd」，再双击「启动到位.cmd」。同页另附一页说明 PDF、5 张关键截图与 SHA-256 校验值。
+> **评委下载（Windows x64 便携包）**：打开 [Releases](https://github.com/wangqianhui1314520-oss/Daowei-SAIG28/releases/latest) 下载 `Daowei-2.1.0-Windows-x64.zip`（即 `28-到位-参赛提交.zip`，约 44.6 MB，已含 Node 26 运行库与编译结果，免安装、免联网、免密钥）→ **完整解压** → 打开 `01-到位` → 先双击「赛前自检.cmd」，再双击「启动到位.cmd」。同页另附一页说明 PDF、5 张关键截图与 SHA-256 校验值。
 
 ## 先跑起来（Windows 10/11 x64）
 
