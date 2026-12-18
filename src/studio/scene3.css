@@ -1,0 +1,140 @@
+.s3-view {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 32%, #f8fafb, #d9e4e7);
+  user-select: none;
+  color: #284644;
+  isolation: isolate;
+}
+.s3-stage,
+.s3-labels {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: none;
+}
+.s3-stage {
+  cursor: grab;
+  outline: none;
+}
+.s3-stage:active {
+  cursor: grabbing;
+}
+.s3-view .s3-stage > svg,
+.s3-view .s3-stage > canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  pointer-events: none;
+}
+.s3-labels {
+  pointer-events: none;
+}
+.s3-view .s3-labels button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #ffffffee;
+  pointer-events: auto;
+  color: #163939;
+  border: 1px solid #d9e3e2;
+  border-left: 3px solid var(--tag);
+  border-radius: 5px;
+  font:
+    500 11px/20px 'Segoe UI',
+    'Microsoft YaHei',
+    sans-serif;
+  display: block;
+  white-space: nowrap;
+  max-width: 158px;
+  height: 22px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 7px;
+  box-shadow: 0 2px 5px #214e4e1a;
+}
+.s3-view .s3-labels button[hidden] {
+  display: none;
+}
+.s3-view .s3-labels button.current,
+.s3-view .s3-labels button:hover {
+  color: white;
+  background: #007968;
+  border-color: #007968;
+  z-index: 2;
+}
+.s3-controls,
+.s3-pad,
+.s3-tip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  padding: 4px;
+  gap: 3px;
+  border: 1px solid #d8e4e5;
+  background: #ffffffed;
+  box-shadow: 0 2px 12px #1b494a10;
+}
+.s3-controls,
+.s3-tip {
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 96%;
+}
+.s3-controls {
+  top: 13px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.s3-view .s3-controls button,
+.s3-view .s3-pad button {
+  font:
+    500 12px/1 'Segoe UI',
+    'Microsoft YaHei',
+    sans-serif;
+  color: #274945;
+  border: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 30px;
+  min-width: 30px;
+  padding: 0 7px;
+  border-radius: 6px;
+  background: transparent;
+}
+.s3-view .s3-controls button[aria-pressed='true'] {
+  background: #e0f4ee;
+  color: #00715e;
+}
+.s3-view .s3-controls button:hover,
+.s3-view .s3-pad button:hover {
+  color: white;
+  background: #007968;
+}
+.s3-tip {
+  bottom: 13px;
+  padding: 5px 11px;
+  color: #476664;
+  font-size: 11px;
+  pointer-events: none;
+}
+.s3-pad {
+  right: 14px;
+  bottom: 58px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.s3-pad button:first-child {
+  grid-column: 2;
+}
+.s3-pad button:nth-child(2) {
+  grid-column: 1;
+}

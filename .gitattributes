@@ -1,0 +1,4 @@
+*.cmd -text
+*.xlsx binary
+*.wasm binary
+*.woff2 binary
