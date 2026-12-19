@@ -30,6 +30,7 @@ import {
 } from '../services/db/photoRepository';
 import { requirements as criteria, type Point, type Project } from './types';
 import { sceneUrl } from './scene';
+import ThemeSwitch from './ThemeSwitch';
 import './Worker.css';
 
 type Props = { project: Project; onRefresh: () => void };
@@ -555,8 +556,8 @@ function WorkerProject({ project, onRefresh }: Props) {
             style={{
               padding: 12,
               borderRadius: 10,
-              background: '#e3f5ee',
-              color: '#146757',
+              background: 'var(--th-e3f5ee)',
+              color: 'var(--th-146757)',
               margin: '10px 0',
               display: 'flex',
               gap: 10,
@@ -693,6 +694,13 @@ function WorkerProject({ project, onRefresh }: Props) {
                 收到「已送达」才算上传成功。缺项表示未提交，待复核表示已收到，不符请按要求补拍。验收通过才计入完成数。
               </p>
               <p>断网时保留页面，恢复连接后自动补传。不要在照片中拍入无关人员或私密信息。</p>
+              <div className="dwW-themeRow">
+                <span>
+                  界面主题
+                  <small>白 / 浅 / 深，随时可切换</small>
+                </span>
+                <ThemeSwitch />
+              </div>
             </>
           )}
           {sheet === 'name' && (

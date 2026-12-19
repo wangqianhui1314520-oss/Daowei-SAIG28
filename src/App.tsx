@@ -37,6 +37,7 @@ import {
 } from 'lucide-react';
 import { type Snapshot, type Point, type State, label, api, requirements } from './dw/types';
 import Worker from './dw/Worker';
+import ThemeSwitch from './dw/ThemeSwitch';
 import Plan from './dw/Plan';
 import { jpeg, actual, reference } from './dw/media';
 import { Modal, Share, PointForm, Help } from './dw/Forms';
@@ -348,7 +349,9 @@ function Panel({
       <button className="total" onClick={all}>
         <div
           className="ring"
-          style={{ background: 'conic-gradient(#008472 ' + ratio + '%, #e5efec 0)' }}
+          style={{
+            background: 'conic-gradient(var(--th-008472) ' + ratio + '%, var(--th-e5efec) 0)',
+          }}
         >
           <span>
             <Check size={22} strokeWidth={3} />
@@ -469,13 +472,14 @@ function Panel({
               点位清单
             </button>
             {admin && (
-              <button style={{ color: '#007967', fontWeight: 700 }} onClick={() => visit()}>
+              <button style={{ color: 'var(--th-007967)', fontWeight: 700 }} onClick={() => visit()}>
                 <Boxes />
                 空间设计
               </button>
             )}
           </nav>
           <div className="row actions">
+            <ThemeSwitch />
             {admin && (
               <button className="icon" title="使用说明" onClick={() => open('help')}>
                 <HelpCircle />

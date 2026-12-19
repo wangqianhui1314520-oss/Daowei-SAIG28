@@ -1,9 +1,9 @@
 .dwW-root {
-  --ww-brand: #007a69;
-  --ww-dark: #102e32;
-  --ww-sub: #566e71;
-  --ww-edge: #dce7e6;
-  --ww-paper: #f3f7f6;
+  --ww-brand: var(--th-007a69);
+  --ww-dark: var(--th-102e32);
+  --ww-sub: var(--th-566e71);
+  --ww-edge: var(--th-dce7e6);
+  --ww-paper: var(--th-f3f7f6);
   max-width: 640px;
   margin: 0 auto;
   background: var(--ww-paper);
@@ -49,7 +49,7 @@
 }
 .dwW-root :is(button, input, select):focus-visible,
 .dwW-root label:has(input[type='file']:focus-visible) {
-  outline: 3px solid #14c9ab;
+  outline: 3px solid var(--th-14c9ab);
   outline-offset: 2px;
 }
 .dwW-root svg {
@@ -63,7 +63,7 @@
   inset: auto;
   z-index: auto;
   margin: 0;
-  background: white;
+  background: var(--th-surface);
   padding: calc(9px + env(safe-area-inset-top, 0px)) 13px 9px 16px;
   border: 0;
   border-bottom: 1px solid var(--ww-edge);
@@ -90,14 +90,14 @@
   padding-left: 11px;
   color: var(--ww-sub);
   line-height: 1.2;
-  border-left: 1px solid #cedcda;
+  border-left: 1px solid var(--th-cedcda);
   letter-spacing: 0.04em;
 }
 .dwW-root .dwW-user {
   margin-left: auto;
   gap: 4px;
-  background: #f1f6f5;
-  color: #365454;
+  background: var(--th-f1f6f5);
+  color: var(--th-365454);
   padding: 7px 10px;
   border-radius: 20px;
   min-height: 36px;
@@ -201,9 +201,9 @@
   padding: 10px 12px;
   margin-top: 10px;
   text-align: left;
-  background: #dff5ec;
+  background: var(--th-dff5ec);
   width: 100%;
-  color: #006455;
+  color: var(--th-006455);
   font-size: 13px;
   border-radius: 10px;
   align-items: center;
@@ -212,8 +212,8 @@
   flex: 1;
 }
 .dwW-root .dwW-warn {
-  background: #fff2d8;
-  color: #865817;
+  background: var(--th-fff2d8);
+  color: var(--th-865817);
 }
 .dwW-filters {
   display: flex;
@@ -240,7 +240,7 @@
   font-variant-numeric: tabular-nums;
 }
 .dwW-root .dwW-filters button[aria-pressed='true'] {
-  color: #006957;
+  color: var(--th-006957);
   font-weight: 730;
 }
 .dwW-filters [aria-pressed='true']::after {
@@ -261,10 +261,10 @@
 }
 .dwW-search,
 .dwW-zone {
-  background: white;
+  background: var(--th-surface);
   border: 1px solid var(--ww-edge);
   border-radius: 10px;
-  color: #5a6f72;
+  color: var(--th-5a6f72);
   display: flex;
   align-items: center;
   height: 41px;
@@ -294,7 +294,7 @@
   border-color: var(--ww-brand);
 }
 .dwW-search input::placeholder {
-  color: #7a8b8d;
+  color: var(--th-7a8b8d);
   font-size: 13px;
 }
 .dwW-root .dwW-clear {
@@ -303,7 +303,7 @@
   place-items: center;
   height: 38px;
   margin-left: -44px;
-  color: #516d6f;
+  color: var(--th-516d6f);
 }
 .dwW-zone {
   position: relative;
@@ -325,7 +325,7 @@
   width: 100%;
   height: 100%;
   padding: 0 25px 0 30px;
-  color: #274d4e;
+  color: var(--th-274d4e);
   font-size: 13px;
   font-weight: 570;
   text-overflow: ellipsis;
@@ -337,7 +337,7 @@
 }
 .dwW-card {
   padding: 13px;
-  background: white;
+  background: var(--th-surface);
   border: 1px solid var(--ww-edge);
   border-radius: 16px;
   box-shadow: 0 2px 3px #183c3804;
@@ -359,7 +359,7 @@
   min-height: 86px;
   border-radius: 10px;
   overflow: hidden;
-  background: #e9efee;
+  background: var(--th-e9efee);
 }
 .dwW-poster img {
   position: absolute;
@@ -376,7 +376,7 @@
   bottom: 5px;
   left: 5px;
   padding: 2px 6px;
-  color: #fff;
+  color: var(--th-on-accent);
   border-radius: 5px;
   background: #10242acc;
   font-size: 10px;
@@ -388,7 +388,7 @@
   align-items: center;
   justify-content: center;
   gap: 5px;
-  color: #557976;
+  color: var(--th-557976);
 }
 .dwW-meta {
   display: flex;
@@ -408,7 +408,7 @@
     'Consolas',
     monospace;
   letter-spacing: 0.03em;
-  color: #52706f;
+  color: var(--th-52706f);
 }
 .dwW-badge {
   font-size: 11px;
@@ -429,20 +429,20 @@
   border-radius: 50%;
 }
 .dwW-issue {
-  color: #ad3a24;
-  background: #fff0ea;
+  color: var(--th-ad3a24);
+  background: var(--th-fff0ea);
 }
 .dwW-done {
-  color: #03755d;
-  background: #e6f7f1;
+  color: var(--th-03755d);
+  background: var(--th-e6f7f1);
 }
 .dwW-review {
-  color: #895505;
-  background: #fff4d8;
+  color: var(--th-895505);
+  background: var(--th-fff4d8);
 }
 .dwW-missing {
-  color: #4d6875;
-  background: #edf2f4;
+  color: var(--th-4d6875);
+  background: var(--th-edf2f4);
 }
 .dwW-meta strong {
   font-size: 17px;
@@ -490,20 +490,20 @@
 }
 .dwW-root .dwW-shutter,
 .dwW-root .dwW-save {
-  color: white;
+  color: var(--th-on-brand);
   background: var(--ww-brand);
   flex: 1;
 }
 .dwW-root .dwW-album {
-  color: #235550;
-  background: #f3f8f7;
-  border-color: #d3e6e1;
+  color: var(--th-235550);
+  background: var(--th-f3f8f7);
+  border-color: var(--th-d3e6e1);
   width: 30%;
   min-width: 82px;
 }
 .dwW-root .dwW-hold {
   flex: 1;
-  background: #ebf4f2;
+  background: var(--th-ebf4f2);
   color: var(--ww-brand);
 }
 .dwW-root .dwW-actions label:has(input:disabled) {
@@ -591,7 +591,7 @@
   max-height: 90dvh;
   max-width: 100%;
   color: var(--ww-dark);
-  background: white;
+  background: var(--th-surface);
   border: 0;
   border-radius: 20px 20px 0 0;
   overflow-y: auto;
@@ -642,7 +642,7 @@
   margin-top: 13px;
 }
 .dwW-sheet p {
-  color: #3d585b;
+  color: var(--th-3d585b);
   margin: 13px 0;
   font-size: 14px;
   line-height: 1.68;
@@ -655,7 +655,7 @@
   border-radius: 10px;
   padding: 12px;
   font-size: 16px;
-  background: #f0f6f5;
+  background: var(--th-f0f6f5);
 }
 .dwW-root .dwW-save {
   width: 100%;
@@ -670,10 +670,10 @@
   font-size: 13px;
 }
 .dwW-root .dwW-entry button {
-  color: #ad3a24;
+  color: var(--th-ad3a24);
 }
 .dwW-root .dwW-entry button:disabled {
-  color: #acbec0;
+  color: var(--th-acbec0);
 }
 @media (max-width: 365px) {
   .dwW-pad {

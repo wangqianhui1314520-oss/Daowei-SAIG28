@@ -1,8 +1,8 @@
 .fio-shade {
-  --fio-ink: #183b39;
-  --fio-muted: #617977;
-  --fio-line: #dce7e5;
-  --fio-brand: #087964;
+  --fio-ink: var(--th-183b39);
+  --fio-muted: var(--th-617977);
+  --fio-line: var(--th-dce7e5);
+  --fio-brand: var(--th-087964);
   position: fixed;
   z-index: 2000;
   inset: 0;
@@ -12,7 +12,6 @@
   background: #0a242759;
   backdrop-filter: blur(3px);
   color: var(--fio-ink);
-  color-scheme: light;
   font:
     14px/1.55 'Segoe UI',
     'PingFang SC',
@@ -26,7 +25,7 @@
   max-height: calc(100dvh - 36px);
   display: flex;
   flex-direction: column;
-  background: white;
+  background: var(--th-surface);
   border-radius: 18px;
   overflow: hidden;
   outline: 0;
@@ -36,7 +35,7 @@
   width: min(1100px, 100%);
 }
 .fio-box.fio-over {
-  outline: 4px solid #28b592;
+  outline: 4px solid var(--th-28b592);
 }
 .fio-box button {
   font: inherit;
@@ -49,23 +48,23 @@
   justify-content: center;
   gap: 6px;
   white-space: nowrap;
-  background: #fff;
-  border: 1px solid #d3e2df;
+  background: var(--th-surface);
+  border: 1px solid var(--th-d3e2df);
   border-radius: 9px;
   cursor: pointer;
   box-shadow: 0 1px 2px #06272408;
 }
 .fio-box button:hover:enabled {
-  background: #f3faf8;
-  border-color: #8abfb3;
+  background: var(--th-f3faf8);
+  border-color: var(--th-8abfb3);
 }
 .fio-box button.fio-primary {
-  color: white;
+  color: var(--th-on-brand);
   background: var(--fio-brand);
   border-color: var(--fio-brand);
 }
 .fio-box button.fio-primary:hover:enabled {
-  background: #06614e;
+  background: var(--th-06614e);
 }
 .fio-box button:disabled {
   opacity: 0.5;
@@ -78,7 +77,7 @@
 .fio-box button:focus-visible,
 .fio-box input:focus-visible,
 .fio-box select:focus-visible {
-  outline: 2px solid #169f83;
+  outline: 2px solid var(--th-169f83);
   outline-offset: 2px;
 }
 .fio-box h2,
@@ -147,7 +146,7 @@
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: #e2f5ef;
+  background: var(--th-e2f5ef);
   color: var(--fio-brand);
 }
 .fio-start {
@@ -156,9 +155,9 @@
 }
 .fio-zone {
   padding: 30px 15px;
-  border: 1.5px dashed #8dc9b9;
+  border: 1.5px dashed var(--th-8dc9b9);
   border-radius: 14px;
-  background: #f3fbf9;
+  background: var(--th-f3fbf9);
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -186,7 +185,7 @@
 }
 .fio-template {
   justify-content: space-between;
-  background: #f5f8f8;
+  background: var(--th-f5f8f8);
   border-radius: 10px;
   padding: 13px 15px;
 }
@@ -208,8 +207,8 @@
   grid-template-rows: minmax(0, 1fr);
   padding: 24px;
   container-type: size;
-  background-color: #edf3f2;
-  background-image: radial-gradient(#b9cecb 0.8px, transparent 0.9px);
+  background-color: var(--th-edf3f2);
+  background-image: radial-gradient(var(--th-b9cecb) 0.8px, transparent 0.9px);
   background-size: 15px 15px;
 }
 .fio-map {
@@ -221,7 +220,7 @@
   position: relative;
   user-select: none;
   box-shadow: 0 4px 15px #16333724;
-  background: #fff;
+  background: var(--th-surface);
 }
 .fio-art img,
 .fio-art svg {
@@ -272,8 +271,8 @@
 .fio-options input:not([type='checkbox']),
 .fio-options select {
   width: 100%;
-  background: white;
-  border: 1px solid #bfd3cf;
+  background: var(--th-surface);
+  border: 1px solid var(--th-bfd3cf);
   border-radius: 8px;
   padding: 9px 11px;
   color: inherit;
@@ -299,16 +298,16 @@
   font-size: 13px;
 }
 .fio-options .fio-warn {
-  color: #99601e;
-  background: #fff6e9;
+  color: var(--th-99601e);
+  background: var(--th-fff6e9);
   padding: 10px;
   border-radius: 8px;
 }
 .fio-size {
   display: grid;
   border-radius: 10px;
-  border: 1px solid #d4ebe4;
-  background: #f2faf7;
+  border: 1px solid var(--th-d4ebe4);
+  background: var(--th-f2faf7);
   padding: 12px 14px;
   color: var(--fio-brand);
   font-size: 12px;
@@ -323,7 +322,7 @@
   width: 100%;
   overflow: auto;
   border-radius: 10px;
-  background: white;
+  background: var(--th-surface);
 }
 .fio-table table {
   width: 100%;
@@ -340,7 +339,7 @@
 .fio-table th {
   position: sticky;
   top: 0;
-  background: #e5f5f0;
+  background: var(--th-e5f5f0);
   color: var(--fio-brand);
 }
 .fio-foot {
@@ -360,11 +359,11 @@
   overflow: auto;
 }
 .fio-error {
-  background: #fff1ee;
-  color: #a94028;
+  background: var(--th-fff1ee);
+  color: var(--th-a94028);
 }
 .fio-status {
-  background: #edfaf4;
+  background: var(--th-edfaf4);
   color: var(--fio-brand);
 }
 .fio-status svg {

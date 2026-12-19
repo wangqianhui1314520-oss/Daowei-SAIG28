@@ -76,6 +76,7 @@ import {
 } from './model';
 import { api, type Project } from '../dw/types';
 import { jpeg } from '../dw/media';
+import ThemeSwitch from '../dw/ThemeSwitch';
 import Board, { vector, raster } from './Board';
 import { Inspector, Num } from './Inspector';
 import './studio.css';
@@ -698,6 +699,7 @@ export default function Studio({ project, training, exit, practice }: Props) {
           </>
         )}
         <div className="st-spacer" />
+        <ThemeSwitch />
         {!training && (
           <>
             <button
