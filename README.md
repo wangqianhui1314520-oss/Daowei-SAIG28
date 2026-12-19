@@ -14,7 +14,7 @@
 | 🤖 AI 模型声明 | ✅ 已写明 | 不调用云端模型：本机 **Windows 自带 OCR 解码**识别打卡照片（`daowei-server/vision.mjs`，离线、无密钥） |
 | 🖥️ 前后端分离 | ✅ 达标 | 前端 React + Vite（`src/` → `dist/`）；本机后端 `daowei-server/server.mjs`（含 `--lan` 内网模式） |
 | 🗄️ 数据库 | ✅ 达标 | SQLite（`daowei-server/server.mjs` 持久化项目 / 点位 / 打卡 / 整改记录） |
-| 🎬 演示视频 | ⚠️ 无独立视频 | `docs/现场演示.md` 脚本 + `docs/示例-整改后进度表.xlsx`；`启动到位.cmd` 可当场跑 |
+| 🎬 演示视频 | ✅ 2 分钟介绍视频 | `docs/到位2.1-介绍视频.mp4`（实机录屏 + AI 配音 + 字幕，1920×1080）；在线观看：https://my.feishu.cn/file/DI6lbuqsHocOBgx5TrGcaDQ0nxd ；另有 `docs/现场演示.md` 脚本 + `docs/示例-整改后进度表.xlsx`；`启动到位.cmd` 可当场跑 |
 
 ## 二、项目亮点
 
