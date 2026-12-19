@@ -1,3 +1,50 @@
+
+# 到位 2.1 ｜施工进度和现场验收打卡（SAIG 2026 · #28 · T05）
+
+> 一张地图管理施工点位：师傅手机拍照打卡，负责人看异常、核准整改，并把进度表交给项目内部人员。
+
+## 一、评委速览
+
+| 检查项 | 状态 | 说明 |
+| --- | --- | --- |
+| 📱 手机适配 | ✅ 达标 | 师傅端手机扫码打卡、手机临时待传；`src/dw/site.css`、`Worker.css` 移动端适配 |
+| 🌗 白色 / 深色双主题 | ✅ 达标（三主题） | **白 · 纯白高对比 / 浅 · 浅青默认 / 深 · 深色夜间**：`src/theme.ts` + `src/theme.css` + `src/dw/ThemeSwitch.tsx`，`localStorage('dw-theme')` 记忆；工作台右上角、空间设计顶栏、师傅端帮助面板可切换 |
+| 🐙 提交到 GitHub | ✅ 达标 | 即本仓库（公开） |
+| 🧾 代码管理 | ✅ 达标 | Git 历史完整；`npm run verify`（ESLint + TS + Vite + Node 测试）与 `赛前自检.cmd` |
+| 🤖 AI 模型声明 | ✅ 已写明 | 不调用云端模型：本机 **Windows 自带 OCR 解码**识别打卡照片（`daowei-server/vision.mjs`，离线、无密钥） |
+| 🖥️ 前后端分离 | ✅ 达标 | 前端 React + Vite（`src/` → `dist/`）；本机后端 `daowei-server/server.mjs`（含 `--lan` 内网模式） |
+| 🗄️ 数据库 | ✅ 达标 | SQLite（`daowei-server/server.mjs` 持久化项目 / 点位 / 打卡 / 整改记录） |
+| 🎬 演示视频 | ⚠️ 无独立视频 | `docs/现场演示.md` 脚本 + `docs/示例-整改后进度表.xlsx`；`启动到位.cmd` 可当场跑 |
+
+## 二、项目亮点
+
+- **扫码即打卡**：电脑端选点 →「手机打卡」→ 师傅扫码（只做定位、不做点位级授权，权限范围=当前项目）；另有「只读进度」码。
+- **异常 → 整改 → 核准闭环**：负责人查看异常、要求整改，师傅重拍，负责人核准后写入进度表并导出 xlsx。
+- **三套主题**（白 / 浅 / 深）且切换记忆；空间设计 3D 预览（`Scene3D.tsx`、`scene3geometry.ts`）。
+- **内网自托管**：`--lan` 模式配合二维码，只在可信内网使用 HTTP，临时授权最长 12 小时可撤销。
+- 赛前自检脚本 `赛前自检.cmd` 检查运行库、入口、端口、内网地址与中文 OCR。
+
+## 三、文件清单与说明
+
+| 文件 / 目录 | 说明 |
+| --- | --- |
+| `README.md` | 本文件 + 原说明 |
+| `index.html` / `vite.config.ts` / `tsconfig*.json` / `eslint.config.js` / `package.json` | 前端入口与工程配置 |
+| `启动到位.cmd` / `赛前自检.cmd` | Windows 启动 / 赛前自检脚本 |
+| `src/App.tsx`、`src/main.tsx` | 前端入口组件 |
+| `src/theme.ts` / `src/theme.css` | 三主题（白 / 浅 / 深）定义与切换逻辑 |
+| `src/dw/` | 工作台模块：`Plan.tsx`（点位地图）、`Forms.tsx`、`ThemeSwitch.tsx`、`Worker.tsx` + `Worker.css`（师傅端）、`media.ts`、`report.ts`、`scene.ts`、`site.css`、`types.ts` |
+| `src/studio/` | 空间设计：`Studio.tsx`、`Board.tsx`、`Files.tsx`、`Inspector.tsx`、`Scene3D.tsx`、`files*.ts`、`scene3*.ts`、`studio.css` |
+| `src/entities/` / `src/services/` | 数据模型与校验（`schemas.ts`、`types.ts`、`model.ts`、`fileUtils.ts`）；`db.ts`、`photoRepository.ts`（本机照片仓库） |
+| `daowei-server/` | 本机 Node 后端：`server.mjs`、`seed.mjs`、`qr.cjs`（二维码）、`vision.mjs`（本地 OCR）、`headline.mjs`、`contrast.mjs`、`preflight.mjs` 与对应测试 |
+| `dist/` | 前端构建产物（`index.html` + `assets/` 20 个文件） |
+| `docs/` | `现场演示.md`、`示例-整改后进度表.xlsx` |
+| `LICENSE` / `STUDIO-LICENSES.txt` / `THIRD-PARTY-DW.md` / `WEB-LICENSES.txt` | 许可与第三方声明 |
+
+---
+
+<!-- ===== 以下为原 README 正文 ===== -->
+
 # 到位 2.1 ｜ 施工进度和现场验收打卡
 
 SAIG · 订单 28 · T05 活动与空间布置 · 江岸区蜂鸟创意
